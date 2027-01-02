@@ -4,7 +4,7 @@
 <div class="notice"><strong>範圍狀態：暫定</strong>　1/2 查核校方教學組：高一正式範圍尚未查得；依先前教學進度與出版社目錄暫定。英文日期不一致，公民僅示範。<a href="https://drive.google.com/drive/folders/1_8ry51AQBt6w8502C_p5QZefFfLhDK7q" target="_blank" rel="noopener">校方進度表</a></div>
 <section id="home"><div class="card"><div class="topline"><div><h2 style="margin:0">本機學習進度</h2><div class="muted" id="summary"></div></div><button class="secondary" id="clearAll">清除本機紀錄</button></div><div class="progressbar"><div id="bar"></div></div><p class="muted">每科 50 題（共 350 題）：基礎 15、進階 25、挑戰 10。本週每科15題新累積診斷、35題精修版複習（含綜合題）；作答獨立保存於本機瀏覽器。</p></div><div class="note"><h3>本週安排 1/2–1/8</h3><p>每天一科50題，分5組，每組10題；先作答，再交卷檢討。1/2國文、1/3英文、1/4數學、1/5地理、1/6歷史、1/7公民、1/8化學。下週優先複習錯題。<a href="https://www.yphs.ntpc.edu.tw/p/412-1000-712.php">校方教學組</a> · <a href="https://www.yphs.ntpc.edu.tw/p/404-1000-7592.php">行事曆</a></p></div><h2>選擇科目</h2><div class="grid" id="subjects"></div></section>
 <section id="detail" hidden><div class="topline"><button class="secondary" id="back">← 返回七科</button><button class="secondary" id="print">列印本頁</button></div><article class="paper" id="paper"></article></section></main><footer>原創練習・非學校官方試題｜第01週診斷・350 題｜範圍仍待正式公告確認</footer>
-<script src="./bank.js"></script><script>
+<script src="./bank.js?v=20270102-clarify"></script><script>
 const DATA=window.EXAM_BANK;
 const KEY='exam-os:115-1-03:20270102-week01';const SIZE=10;let saved={};try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){}let active=null;
 const $=id=>document.getElementById(id),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

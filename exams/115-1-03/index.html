@@ -4,7 +4,7 @@
 <div class="notice"><strong>範圍狀態：暫定</strong>　依校方教學進度表整理，正式考試範圍尚待確認；英文日期不一致，公民僅示範題型。<a href="https://drive.google.com/drive/folders/1_8ry51AQBt6w8502C_p5QZefFfLhDK7q" target="_blank" rel="noopener">校方進度表</a></div>
 <section class="card" style="margin:0 0 20px"><h2 style="margin:0 0 6px">每週複習包</h2><p class="muted">第01週・2027/01/02–01/08｜七科350題，含105題新累積診斷。</p><a class="btn" href="week-01/">開始第01週練習 →</a></section><section id="home"><div class="card"><div class="topline"><div><h2 style="margin:0">本機學習進度</h2><div class="muted" id="summary"></div></div><button class="secondary" id="clearAll">清除本機紀錄</button></div><div class="progressbar"><div id="bar"></div></div><p class="muted">每科 50 題（共 350 題）：基礎 15、進階 25、挑戰 10。精修版採新題庫，舊版作答紀錄不會套用；本版進度仍僅保存在目前瀏覽器。</p></div><h2>選擇科目</h2><div class="grid" id="subjects"></div></section>
 <section id="detail" hidden><div class="topline"><button class="secondary" id="back">← 返回七科</button><button class="secondary" id="print">列印本頁</button></div><article class="paper" id="paper"></article></section></main><footer>原創練習・非學校官方試題｜350 題精修版｜範圍仍待正式公告確認</footer>
-<script src="./bank-v3.js?v=20261226-rationale"></script><script>
+<script src="./bank-v3.js?v=20270102-clarify"></script><script>
 const DATA=window.EXAM_BANK;
 const KEY='exam-os:115-1-03:bank-v3-review';const SIZE=10;let saved={};try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){}let active=null;
 const $=id=>document.getElementById(id),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
